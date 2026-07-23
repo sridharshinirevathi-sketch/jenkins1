@@ -4,13 +4,13 @@ pipeline {
     stages {
         stage('Build') {
             steps {
-                bat 'javac Calculator.java'
+                bat 'javac Hello.java'
             }
         }
 
         stage('Run') {
             steps {
-                bat 'java Calculator'
+                bat 'java Hello'
             }
         }
     }
